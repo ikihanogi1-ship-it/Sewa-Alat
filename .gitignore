@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+!**/.env.example
+.vercel/
+node_modules/
+supabase/.temp/
+
+Catatan list identitas*
+*.xlsx
+KATALOG IKI SEWA.pdf

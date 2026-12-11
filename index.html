@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14213d" />
+    <title>IKI SEWA — Sistem Administrasi</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="loginScreen" class="login-screen">
+      <div class="login-card">
+        <div class="login-brand">
+          <img src="./Logo IKI SEWA.jpeg" alt="Logo IKI SEWA" />
+          <div>
+            <p class="eyebrow">SISTEM ADMINISTRASI</p>
+            <h1>IKI SEWA</h1>
+          </div>
+        </div>
+        <div class="login-copy">
+          <h2>Kelola sewa dengan lebih rapi.</h2>
+          <p>Transaksi, stok, pengembalian, dan rekap keuangan dalam satu tempat.</p>
+        </div>
+        <form id="loginForm" class="login-form">
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" type="email" autocomplete="username" required placeholder="nama@iki-sewa.com" />
+          <label for="loginPassword">Kata sandi</label>
+          <input id="loginPassword" type="password" autocomplete="current-password" required placeholder="Masukkan kata sandi" />
+          <p id="loginError" class="login-error" aria-live="polite"></p>
+          <button class="button button-primary button-wide" type="submit">Masuk ke sistem <span>→</span></button>
+        </form>
+        <div class="prototype-note"><span class="dot dot-amber"></span> Akses tim IKI SEWA · akun dikelola Admin</div>
+      </div>
+      <div class="login-art">
+        <div class="art-glow"></div>
+        <div class="art-copy">
+          <span class="art-tag">OPERASIONAL LEBIH MUDAH</span>
+          <h2>Dari booking<br />sampai barang kembali.</h2>
+          <p>Satu alur yang jelas untuk tim IKI SEWA.</p>
+          <div class="art-stat-row">
+            <div><strong>01</strong><span>Catat order</span></div>
+            <div><strong>02</strong><span>Pantau stok</span></div>
+            <div><strong>03</strong><span>Rekap keuangan</span></div>
+          </div>
+        </div>
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+      </div>
+    </div>
+
+    <div id="appShell" class="app-shell is-hidden">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <img src="./Logo IKI SEWA.jpeg" alt="" />
+          <div><strong>IKI SEWA</strong><small>ADMINISTRASI</small></div>
+        </div>
+        <div class="workspace-label">WORKSPACE</div>
+        <nav id="mainNav" class="main-nav" aria-label="Navigasi utama"></nav>
+        <div class="sidebar-bottom">
+          <div class="help-card">
+            <div class="help-icon">?</div>
+            <div><strong>Butuh bantuan?</strong><small>Hubungi admin sistem</small></div>
+            <span>›</span>
+          </div>
+          <button id="logoutButton" class="profile-button">
+            <span id="avatarInitials" class="avatar">SA</span>
+            <span class="profile-copy"><strong id="profileName">Saffa Adeline</strong><small id="profileRole">Admin</small></span>
+            <span class="profile-menu">···</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="breadcrumb"><span>IKI SEWA</span><b>/</b><strong id="pageCrumb">Ringkasan</strong></div>
+          <div class="topbar-actions">
+            <div class="today-chip"><span class="calendar-icon">▦</span><span id="todayText"></span></div>
+            <button class="icon-button notification-button" aria-label="Notifikasi"><span>♧</span><i></i></button>
+          </div>
+        </header>
+        <div id="pageContent" class="page-content"></div>
+      </main>
+    </div>
+
+    <div id="modalRoot"></div>
+    <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./supabase-config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
